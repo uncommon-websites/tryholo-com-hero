@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLO Hero Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F5F3;
+            overflow-x: hidden;
+        }
+        .font-serif-custom {
+            font-family: 'Instrument Serif', serif;
+        }
+        /* Hide scrollbar for clean look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="text-[#111]">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 py-5 max-w-[1440px] mx-auto">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-black">
+                <path d="M12 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M4 12H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="10.5" y="10.5" width="3" height="3" fill="#F5F5F3"/> <!-- Cutout center effect -->
+                <circle cx="12" cy="4" r="1.5" fill="currentColor"/>
+                <circle cx="12" cy="20" r="1.5" fill="currentColor"/>
+                <circle cx="4" cy="12" r="1.5" fill="currentColor"/>
+                <circle cx="20" cy="12" r="1.5" fill="currentColor"/>
+            </svg>
+            <span class="text-2xl font-semibold tracking-wide">HOLO</span>
+        </div>
+
+        <!-- Links -->
+        <div class="hidden md:flex items-center gap-8 text-[15px] font-medium text-gray-800">
+            <a href="#" class="hover:text-black transition-colors">Biomarkers</a>
+            <a href="#" class="hover:text-black transition-colors">FAQ</a>
+            <a href="#" class="hover:text-black transition-colors">Blog</a>
+            <a href="#" class="hover:text-black transition-colors">Gift Holo</a>
+        </div>
+
+        <!-- CTA -->
+        <a href="#" class="bg-[#111] text-white px-5 py-2.5 rounded-lg text-[15px] font-medium hover:bg-gray-800 transition-colors">
+            Join now
+        </a>
+    </nav>
+
+    <!-- Hero Content -->
+    <main class="pt-20 pb-10 flex flex-col items-center justify-center">
+        
+        <!-- Text Section -->
+        <div class="text-center max-w-3xl px-4 mb-20">
+            <h1 class="font-serif-custom text-6xl md:text-[5.5rem] leading-[0.95] mb-8 tracking-tight">
+                Your companion <br>
+                for lifelong vitality.
+            </h1>
+            <p class="text-gray-600 text-lg md:text-[1.1rem] leading-relaxed max-w-2xl mx-auto mb-10 font-normal">
+                Test 110+ biomarkers every year, track all your health in a single place, and get insights from top doctors. All starting at just €199.
+            </p>
+            <a href="#" class="inline-block bg-[#111] text-white px-8 py-3.5 rounded-lg text-[15px] font-medium hover:bg-gray-800 transition-colors">
+                Start testing
+            </a>
+        </div>
+
+        <!-- Image Gallery -->
+        <div class="w-full overflow-x-auto no-scrollbar pb-10">
+            <div class="flex items-center justify-center gap-6 min-w-max px-4 md:px-10">
+                
+                <!-- Tennis (Left Cutoff) -->
+                <div class="relative overflow-hidden rounded-[2rem] w-[200px] h-[300px] opacity-80">
+                    <img src="https://placehold.co/200x300/556B2F/FFFFFF?text=Tennis" alt="Tennis Court" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Rock Climber (Tall) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[280px] h-[480px] shadow-lg">
+                    <img src="https://placehold.co/280x480/8B4513/FFFFFF?text=Climber" alt="Rock Climber" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Couple Bench (Wide) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[360px] h-[240px] shadow-md">
+                    <img src="https://placehold.co/360x240/87CEEB/FFFFFF?text=Vitality" alt="Couple on Bench" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Biker (Square-ish) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[340px] h-[340px] shadow-md">
+                    <img src="https://placehold.co/340x340/708090/FFFFFF?text=Adventure" alt="Mountain Biker" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Runner (Square-ish) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[280px] h-[280px] shadow-md">
+                    <img src="https://placehold.co/280x280/FFA500/FFFFFF?text=Running" alt="Runner Sunset" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Skier (Tall) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[240px] h-[440px] shadow-lg">
+                    <img src="https://placehold.co/240x440/0047AB/FFFFFF?text=Skiing" alt="Skier" class="w-full h-full object-cover">
+                </div>
+
+                <!-- Park (Wide - Right Cutoff) -->
+                <div class="relative overflow-hidden rounded-[2.5rem] w-[300px] h-[240px] shadow-md">
+                    <img src="https://placehold.co/300x240/228B22/FFFFFF?text=Nature" alt="Park" class="w-full h-full object-cover">
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
