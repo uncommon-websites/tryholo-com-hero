@@ -3,49 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HOLO Hero Section</title>
+    <title>Holo - Lifelong Vitality</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #F5F5F3;
-            overflow-x: hidden;
+            background-color: #F5F5F4;
         }
-        .font-serif-custom {
-            font-family: 'Instrument Serif', serif;
-        }
-        /* Hide scrollbar for clean look */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
+        .smooth-corners {
+            border-radius: 2.5rem;
         }
     </style>
 </head>
-<body class="text-[#111]">
+<body class="bg-[#F5F5F4] text-[#111] min-h-screen flex flex-col overflow-x-hidden">
 
-    <!-- Navbar -->
-    <nav class="flex justify-between items-center px-6 py-5 max-w-[1440px] mx-auto">
+    <!-- Navigation -->
+    <nav class="w-full px-6 py-5 md:px-10 flex justify-between items-center max-w-[1600px] mx-auto bg-[#F5F5F4]">
         <!-- Logo -->
-        <div class="flex items-center gap-2">
+        <div class="flex items-center gap-3">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-black">
-                <path d="M12 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                <path d="M4 12H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-                <rect x="10.5" y="10.5" width="3" height="3" fill="#F5F5F3"/> <!-- Cutout center effect -->
-                <circle cx="12" cy="4" r="1.5" fill="currentColor"/>
-                <circle cx="12" cy="20" r="1.5" fill="currentColor"/>
-                <circle cx="4" cy="12" r="1.5" fill="currentColor"/>
-                <circle cx="20" cy="12" r="1.5" fill="currentColor"/>
+                <rect x="10" y="10" width="4" height="4" fill="currentColor"/>
+                <rect x="10" y="3" width="4" height="4" fill="currentColor"/>
+                <rect x="10" y="17" width="4" height="4" fill="currentColor"/>
+                <rect x="3" y="10" width="4" height="4" fill="currentColor"/>
+                <rect x="17" y="10" width="4" height="4" fill="currentColor"/>
             </svg>
-            <span class="text-2xl font-semibold tracking-wide">HOLO</span>
+            <span class="text-2xl font-medium tracking-tight">HOLO</span>
         </div>
 
-        <!-- Links -->
+        <!-- Desktop Menu -->
         <div class="hidden md:flex items-center gap-8 text-[15px] font-medium text-gray-800">
             <a href="#" class="hover:text-black transition-colors">Biomarkers</a>
             <a href="#" class="hover:text-black transition-colors">FAQ</a>
@@ -53,72 +42,86 @@
             <a href="#" class="hover:text-black transition-colors">Gift Holo</a>
         </div>
 
-        <!-- CTA -->
-        <a href="#" class="bg-[#111] text-white px-5 py-2.5 rounded-lg text-[15px] font-medium hover:bg-gray-800 transition-colors">
+        <!-- CTA Button -->
+        <a href="#" class="bg-[#151515] text-white text-[15px] font-medium px-5 py-2.5 rounded-lg hover:bg-black/80 transition-colors">
             Join now
         </a>
     </nav>
 
-    <!-- Hero Content -->
-    <main class="pt-20 pb-10 flex flex-col items-center justify-center">
+    <!-- Announcement Bar -->
+    <div class="w-full bg-[#0066CC] text-white py-3 px-4 flex justify-center items-center text-[13px] md:text-sm font-normal tracking-wide">
+        <span class="text-center">We offer up to 100% private insurance reimbursement support in all our plans.</span>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 ml-2 opacity-90 cursor-pointer">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+        </svg>
+    </div>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex flex-col items-center pt-20 md:pt-24 w-full">
         
-        <!-- Text Section -->
-        <div class="text-center max-w-3xl px-4 mb-20">
-            <h1 class="font-serif-custom text-6xl md:text-[5.5rem] leading-[0.95] mb-8 tracking-tight">
-                Your companion <br>
-                for lifelong vitality.
+        <!-- Hero Text -->
+        <div class="text-center max-w-4xl px-4 mb-20 z-10">
+            <h1 class="text-5xl md:text-[64px] leading-[1.05] font-medium text-[#111] tracking-tighter mb-6">
+                Your companion <br> for lifelong vitality.
             </h1>
-            <p class="text-gray-600 text-lg md:text-[1.1rem] leading-relaxed max-w-2xl mx-auto mb-10 font-normal">
+            <p class="text-[#555] text-lg md:text-[19px] leading-relaxed max-w-2xl mx-auto font-normal tracking-normal">
                 Test 110+ biomarkers every year, track all your health in a single place, and get insights from top doctors. All starting at just €199.
             </p>
-            <a href="#" class="inline-block bg-[#111] text-white px-8 py-3.5 rounded-lg text-[15px] font-medium hover:bg-gray-800 transition-colors">
-                Start testing
-            </a>
+            <div class="mt-10">
+                <a href="#" class="bg-[#151515] text-white text-[15px] font-medium px-8 py-3.5 rounded-lg hover:bg-black transition-colors inline-block">
+                    Start testing
+                </a>
+            </div>
         </div>
 
-        <!-- Image Gallery -->
-        <div class="w-full overflow-x-auto no-scrollbar pb-10">
-            <div class="flex items-center justify-center gap-6 min-w-max px-4 md:px-10">
+        <!-- Image Carousel / Grid -->
+        <div class="w-full relative mt-4 mb-10">
+            <!-- Flex container centered horizontally, items centered vertically to create the wave effect -->
+            <div class="flex items-center justify-center gap-6 px-4 min-w-max">
                 
-                <!-- Tennis (Left Cutoff) -->
-                <div class="relative overflow-hidden rounded-[2rem] w-[200px] h-[300px] opacity-80">
-                    <img src="https://placehold.co/200x300/556B2F/FFFFFF?text=Tennis" alt="Tennis Court" class="w-full h-full object-cover">
+                <!-- 1. Tennis (Left edge) -->
+                <div class="relative w-40 h-64 smooth-corners overflow-hidden flex-shrink-0 opacity-90">
+                     <img src="https://placehold.co/400x600/6B705C/FFFFFF/png?text=Tennis" class="w-full h-full object-cover" alt="Tennis Court">
                 </div>
 
-                <!-- Rock Climber (Tall) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[280px] h-[480px] shadow-lg">
-                    <img src="https://placehold.co/280x480/8B4513/FFFFFF?text=Climber" alt="Rock Climber" class="w-full h-full object-cover">
+                <!-- 2. Climber (Tall) -->
+                <div class="relative w-64 h-[440px] smooth-corners overflow-hidden flex-shrink-0">
+                    <img src="https://placehold.co/600x900/A0522D/FFFFFF/png?text=Climber" class="w-full h-full object-cover" alt="Rock Climbing">
                 </div>
 
-                <!-- Couple Bench (Wide) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[360px] h-[240px] shadow-md">
-                    <img src="https://placehold.co/360x240/87CEEB/FFFFFF?text=Vitality" alt="Couple on Bench" class="w-full h-full object-cover">
+                <!-- 3. Couple (Wide) -->
+                <div class="relative w-[340px] h-[260px] smooth-corners overflow-hidden flex-shrink-0">
+                    <img src="https://placehold.co/800x600/5F9EA0/FFFFFF/png?text=Relaxing" class="w-full h-full object-cover" alt="Couple on Bench">
                 </div>
 
-                <!-- Biker (Square-ish) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[340px] h-[340px] shadow-md">
-                    <img src="https://placehold.co/340x340/708090/FFFFFF?text=Adventure" alt="Mountain Biker" class="w-full h-full object-cover">
+                <!-- 4. Biker (Square-ish) -->
+                <div class="relative w-[300px] h-[300px] smooth-corners overflow-hidden flex-shrink-0">
+                    <img src="https://placehold.co/700x700/556B2F/FFFFFF/png?text=Biking" class="w-full h-full object-cover" alt="Mountain Biking">
                 </div>
 
-                <!-- Runner (Square-ish) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[280px] h-[280px] shadow-md">
-                    <img src="https://placehold.co/280x280/FFA500/FFFFFF?text=Running" alt="Runner Sunset" class="w-full h-full object-cover">
+                <!-- 5. Runner (Square-ish) -->
+                <div class="relative w-[280px] h-[280px] smooth-corners overflow-hidden flex-shrink-0">
+                    <img src="https://placehold.co/700x700/D2691E/FFFFFF/png?text=Running" class="w-full h-full object-cover" alt="Beach Running">
                 </div>
 
-                <!-- Skier (Tall) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[240px] h-[440px] shadow-lg">
-                    <img src="https://placehold.co/240x440/0047AB/FFFFFF?text=Skiing" alt="Skier" class="w-full h-full object-cover">
+                <!-- 6. Skier (Tallest) -->
+                <div class="relative w-[240px] h-[500px] smooth-corners overflow-hidden flex-shrink-0"> 
+                    <img src="https://placehold.co/600x1000/0066CC/FFFFFF/png?text=Skiing" class="w-full h-full object-cover" alt="Skiing">
                 </div>
 
-                <!-- Park (Wide - Right Cutoff) -->
-                <div class="relative overflow-hidden rounded-[2.5rem] w-[300px] h-[240px] shadow-md">
-                    <img src="https://placehold.co/300x240/228B22/FFFFFF?text=Nature" alt="Park" class="w-full h-full object-cover">
+                <!-- 7. Park (Wide) -->
+                <div class="relative w-[320px] h-[240px] smooth-corners overflow-hidden flex-shrink-0">
+                    <img src="https://placehold.co/800x600/228B22/FFFFFF/png?text=Park" class="w-full h-full object-cover" alt="Park Relaxing">
+                </div>
+                
+                 <!-- 8. Right Edge -->
+                <div class="relative w-24 h-64 rounded-l-[2.5rem] overflow-hidden flex-shrink-0 opacity-90">
+                     <img src="https://placehold.co/200x600/4682B4/FFFFFF/png?text=Sea" class="w-full h-full object-cover" alt="Sea View">
                 </div>
 
             </div>
         </div>
 
     </main>
-
 </body>
 </html>
